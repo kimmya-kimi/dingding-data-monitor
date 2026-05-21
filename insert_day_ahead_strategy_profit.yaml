@@ -1,0 +1,60 @@
+云南省:
+  DELTA: 1
+  用电侧: 伯劳2
+  发电侧: 松鸦
+  manager: 13800000000
+  check_time: 13:00
+安徽省:
+  DELTA: 1
+  用电侧: 临时麦芽
+  发电侧: 银鸥
+  manager: 13800000000
+  check_time:
+山西省:
+  用电侧_DELTA: 1
+  发电侧_DELTA: 2
+  用电侧: 榕树叶
+  发电侧: 葛根
+  manager: 13800000000
+  发电侧_check_time: "17:00"
+  check_time: 09:30
+山东省:
+  DELTA: 1
+  用电侧: 龍四
+  发电侧: 錿四
+  manager: 13800000000
+  check_time: 10:30
+海南省:
+  DELTA: 1
+  用电侧: 冰琦-价差
+  manager: 13800000000
+  check_time: 16:00
+广东省:
+  DELTA: 1
+  用电侧: 冰雪-动量模型
+  manager: 13800000000
+  check_time: 16:00
+陕西省:
+  用电侧_DELTA: [1, 2]
+  发电侧_DELTA: [1, 2]
+  用电侧: 动量加权_陕西用户侧
+  发电侧: 动量加权_陕西新能源侧
+  manager: 13800000000
+  check_time: 15:05
+辽宁省:
+  DELTA: 1
+  用电侧: 榕树叶ln
+  manager: 13800000000
+  check_time:
+江西省:
+  用电侧_DELTA: [1, 2]
+  发电侧_DELTA: [1, 2]
+  用电侧: 江西_动量加权用户侧
+  发电侧: 江西_动量加权新能源侧
+  manager: 13800000000
+  check_time: 06:45
+# 黑龙江省:
+#   DELTA: 1
+#   用电侧: 伊春
+#   manager: 13800000000
+#   check_time: 09:15

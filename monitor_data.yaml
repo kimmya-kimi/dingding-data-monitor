@@ -1,0 +1,228 @@
+tasks:
+  - name: 湖北省风电功率预测数据
+    table: actual_power_forecast_quarterly
+    province: 湖北省
+    manager: 13800000000
+    alg_name: 鄂风后
+    start_at: ""
+    deadline: "10:00"
+  - name: 湖北省光电功率预测数据
+    table: actual_power_forecast_quarterly
+    province: 湖北省
+    manager: 13800000000
+    alg_name: 鄂光后
+    start_at: ""
+    deadline: "10:00"
+  - name: 湖北省水电功率预测数据(鄂水前)
+    table: forecast_power_forecast_quarterly
+    province: 湖北省
+    manager: 13800000000
+    alg_name: 鄂水前
+    filters:
+      forecast_type: 3
+    start_at: ""
+    deadline: "10:00"
+  - name: 湖北省水电功率预测数据(鄂水后)
+    table: actual_power_forecast_quarterly
+    province: 湖北省
+    manager: 13800000000
+    alg_name: 鄂水后
+    start_at: ""
+    deadline: "10:00"
+  - name: 云南日前策略
+    table: day_ahead_strategy_coef_hourly
+    province: 云南省
+    strategy_name: 伯劳
+    start_at: "11:55"
+    deadline: "13:00"
+  # - name: 甘肃省24点实时负荷预测中长期
+  #   table: actual_load_longterm
+  #   province: 甘肃省
+  #   start_at: ""
+  #   deadline: "12:00"
+  - name: 甘肃省日前负荷预测每日分时MAE
+    table: forecast_load_forecast_mae_daily
+    province: 甘肃省
+    start_at: ""
+    deadline: "12:00"
+  - name: 湖北省96点实时负荷预测
+    table: actual_load_forecast_quarterly
+    province: 湖北省
+    manager: 13800000000
+    filters:
+      forecast_type: 1
+    start_at: "08:40"
+    deadline: "12:00"
+  - name: 江西省日前负荷预测每日分时MAE
+    table: forecast_load_forecast_mae_daily
+    province: 江西省
+    filters:
+      forecast_target: 1
+    start_at: ""
+    deadline: "12:00"
+  - name: 山东省24点实时负荷预测中长期数据
+    table: actual_load_longterm
+    province: 山东省
+    filters:
+      forecast_type: 1
+    start_at: ""
+    deadline: "12:00"
+  - name: 山东省24点日前负荷预测
+    table: forecast_load_forecast_hourly
+    province: 山东省
+    start_at: ""
+    deadline: "12:00"
+  - name: 山东省日前负荷预测每日分时MAE
+    table: forecast_load_forecast_mae_daily
+    province: 山东省
+    filters:
+      forecast_target: 1
+    start_at: ""
+    deadline: "12:00"
+  - name: 陕西24点实时负荷预测数据
+    table: actual_load_forecast_hourly
+    province: 陕西省
+    start_at: ""
+    deadline: "12:00"
+  - name: 陕西省24点日前负荷预测
+    table: forecast_load_forecast_hourly
+    province: 陕西省
+    start_at: ""
+    deadline: "12:00"
+  - name: 辽宁省日前负荷预测每日分时MAE
+    table: forecast_load_forecast_mae_daily
+    province: 辽宁省
+    filters:
+      forecast_target: 1
+    start_at: ""
+    deadline: "12:00"
+  - name: 安徽日前负荷预测每日分时MAE
+    table: forecast_load_forecast_mae_daily
+    province: 安徽省
+    filters:
+      forecast_target: 1
+    start_at: ""
+    deadline: "12:00"
+  - name: 蒙西实时负荷预测每日分时MAE
+    table: forecast_load_forecast_mae_daily
+    province: 蒙西
+    manager: 13800000000
+    filters:
+      forecast_target: 2
+    start_at: "08:00"
+    deadline: "12:00"
+  # - name: 山西96点实时负荷预测
+  #   table: actual_load_forecast_quarterly
+  #   province: 山西省
+  #   filters:
+  #     forecast_type: 1
+  #   start_at: ""
+  #   deadline: "12:00"
+  # - name: 山西省96点日前负荷预测
+  #   table: forecast_load_forecast_quarterly
+  #   province: 山西省
+  #   filters:
+  #     forecast_type: 1
+  #   start_at: ""
+  #   deadline: "12:00"
+  - name: 山西省日前负荷预测每日分时MAE
+    table: forecast_load_forecast_mae_daily
+    province: 山西省
+    filters:
+      forecast_target: 1
+    start_at: ""
+    deadline: "12:00"
+  - name: 湖北实时新能源功率预测
+    table: actual_power_forecast_quarterly
+    province: 湖北省
+    manager: 13800000000
+    alg_ids: [487, 488, 492, 491, 507, 564]
+    start_at: ""
+    deadline: "10:00"
+  - name: 湖北竞价空间预测
+    table: actual_load_forecast_quarterly
+    province: 湖北省
+    manager: 13800000000
+    alg_id: 570
+    start_at: "08:50"
+    deadline: "10:00"
+  # - name: 陕西日前策略(hourly)
+  #   table: day_ahead_strategy_coef_hourly
+  #   province: 陕西省
+  #   start_at: "15:00"
+  #   deadline: "16:00"
+  # - name: 陕西日前策略(quarterly)
+  #   table: day_ahead_strategy_coef_quarterly
+  #   province: 陕西省
+  #   start_at: "15:00"
+  #   deadline: "16:00"
+  - name: 陕西D-2售电日前策略
+    table: day_ahead_strategy_coef_quarterly
+    province: 陕西省
+    strategy_name: 动量加权_陕西用户侧
+    info_date_offset: 2
+    start_at: "15:00"
+    deadline: "16:00"
+  - name: 陕西D-2新能源日前策略
+    table: day_ahead_strategy_coef_quarterly
+    province: 陕西省
+    strategy_name: 动量加权_陕西新能源侧
+    info_date_offset: 2
+    start_at: "15:00"
+    deadline: "16:00"
+  - name: 蒙西光伏功率预测数据
+    table: actual_power_forecast_quarterly
+    province: 蒙西
+    manager: 13800000000
+    alg_name: 混合蒙光后
+    start_at: ""
+    deadline: "09:00"
+  - name: 蒙西风电功率预测数据
+    table: actual_power_forecast_quarterly
+    province: 蒙西
+    manager: 13800000000
+    alg_name: 混合蒙风后
+    start_at: ""
+    deadline: "09:00"
+  - name: 新疆日前负荷预测数据
+    table: forecast_load_forecast_quarterly
+    province: 新疆维吾尔自治区
+    manager: 13800000000
+    alg_name: 松山_新疆_V2
+    start_at: ""
+    deadline: "09:10"
+  - name: 新疆日前新能源预测数据
+    table: forecast_power_forecast_quarterly
+    province: 新疆维吾尔自治区
+    manager: 13800000000
+    alg_name: alpha
+    start_at: ""
+    deadline: "09:10"
+  - name: 新疆日前价格预测数据
+    table: price_forecast_quarterly
+    province: 新疆维吾尔自治区
+    manager: 13800000000
+    alg_name: 伊犁河3
+    start_at: ""
+    deadline: "09:30"
+  - name: 宁夏日分时价格预测
+    table: price_forecast_hourly
+    province: 宁夏回族自治区
+    manager: 13800000000
+    alg_name: 云雀
+    start_at: ""
+    deadline: "09:35"
+  - name: 河北南网日前价格预测
+    table: price_forecast_quarterly
+    province: 冀南
+    manager: 13800000000
+    alg_name: 易水寒
+    start_at: ""
+    deadline: "12:00"
+  - name: 河北南网实时价格预测
+    table: price_forecast_quarterly
+    province: 冀南
+    manager: 13800000000
+    alg_name: 太平道
+    start_at: ""
+    deadline: "12:00"
